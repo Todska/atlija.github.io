@@ -3,23 +3,296 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Name - Personal Website</title>
+    <title>Atlija — Developer</title>
+    <meta name="description" content="Personal portfolio of Atlija — developer, builder, creator.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Your Name</h1>
-        <p>Welcome to my personal website!</p>
-    </header>
-    <section>
-        <h2>About Me</h2>
-        <p>Write a short bio about yourself here.</p>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__container">
+            <a href="#home" class="nav__logo">atlija<span class="accent">.</span></a>
+            <ul class="nav__links" id="navLinks">
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#skills" class="nav__link">Skills</a></li>
+                <li><a href="#projects" class="nav__link">Projects</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <canvas id="particles" aria-hidden="true"></canvas>
+        <div class="hero__content">
+            <p class="hero__greeting">Hello, I'm</p>
+            <h1 class="hero__name">Atlija</h1>
+            <div class="hero__role" aria-live="polite">
+                <span id="typewriter"></span><span class="cursor" aria-hidden="true">|</span>
+            </div>
+            <p class="hero__description">
+                I build things for the web and beyond. Passionate about clean code,
+                great design, and experiences that actually matter.
+            </p>
+            <div class="hero__cta">
+                <a href="#projects" class="btn btn--primary">View My Work</a>
+                <a href="#contact" class="btn btn--secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero__scroll" aria-hidden="true">
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
     </section>
-    <section>
-        <h2>Projects</h2>
-        <p>Highlight your projects, skills, and achievements.</p>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__tag">01 / About</span>
+                <h2 class="section__title">Who I Am</h2>
+            </div>
+            <div class="about__grid">
+                <div class="about__text reveal">
+                    <p>
+                        I'm a developer who loves turning complex problems into elegant solutions.
+                        Whether it's a sleek user interface or a robust backend system, I bring
+                        the same curiosity and care to everything I build.
+                    </p>
+                    <p>
+                        When I'm not coding, you'll find me exploring new technologies,
+                        contributing to open source, or going deep on a problem that caught my attention.
+                    </p>
+                    <div class="about__tags">
+                        <span class="tag">Open Source</span>
+                        <span class="tag">Web Dev</span>
+                        <span class="tag">Problem Solver</span>
+                        <span class="tag">GitHub</span>
+                        <span class="tag">Curious Mind</span>
+                    </div>
+                </div>
+                <div class="about__visual reveal">
+                    <div class="about__card">
+                        <div class="about__avatar" aria-label="Avatar for Atlija">A</div>
+                        <div class="about__stats">
+                            <div class="stat">
+                                <div class="stat__row">
+                                    <span class="stat__num" data-count="50">0</span>
+                                    <span class="stat__plus">+</span>
+                                </div>
+                                <span class="stat__label">Projects</span>
+                            </div>
+                            <div class="stat__divider"></div>
+                            <div class="stat">
+                                <div class="stat__row">
+                                    <span class="stat__num" data-count="3">0</span>
+                                    <span class="stat__plus">+</span>
+                                </div>
+                                <span class="stat__label">Years</span>
+                            </div>
+                            <div class="stat__divider"></div>
+                            <div class="stat">
+                                <div class="stat__row">
+                                    <span class="stat__num" data-count="100">0</span>
+                                    <span class="stat__plus">%</span>
+                                </div>
+                                <span class="stat__label">Passion</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
-    <footer>
-        <p>Contact me at your.email@example.com</p>
+
+    <!-- Skills -->
+    <section class="section section--alt" id="skills">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__tag">02 / Skills</span>
+                <h2 class="section__title">What I Work With</h2>
+            </div>
+            <div class="skills__grid">
+                <div class="skill-card reveal">
+                    <span class="skill-card__icon" aria-hidden="true">⚡</span>
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML &amp; CSS</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>TypeScript</li>
+                    </ul>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="skill-card__icon" aria-hidden="true">🛠</span>
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>Python</li>
+                        <li>REST APIs</li>
+                        <li>Databases</li>
+                    </ul>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="skill-card__icon" aria-hidden="true">🚀</span>
+                    <h3>Tooling</h3>
+                    <ul>
+                        <li>Git &amp; GitHub</li>
+                        <li>Docker</li>
+                        <li>CI / CD</li>
+                        <li>Linux</li>
+                    </ul>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="skill-card__icon" aria-hidden="true">🎨</span>
+                    <h3>Design</h3>
+                    <ul>
+                        <li>Figma</li>
+                        <li>UI / UX Principles</li>
+                        <li>Responsive Design</li>
+                        <li>Accessibility</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__tag">03 / Projects</span>
+                <h2 class="section__title">Things I've Built</h2>
+            </div>
+            <div class="projects__grid">
+                <article class="project-card reveal">
+                    <div class="project-card__header">
+                        <span class="project-card__folder" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                                <path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/>
+                            </svg>
+                        </span>
+                        <div class="project-card__links">
+                            <a href="https://github.com/Todska" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-card__title">Project Alpha</h3>
+                    <p class="project-card__desc">
+                        A showcase of what's possible when clean code meets great design.
+                        Built with modern web technologies and attention to every detail.
+                    </p>
+                    <div class="project-card__tags">
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-card__header">
+                        <span class="project-card__folder" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                                <path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/>
+                            </svg>
+                        </span>
+                        <div class="project-card__links">
+                            <a href="https://github.com/Todska" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-card__title">Project Beta</h3>
+                    <p class="project-card__desc">
+                        An exploration of ideas transformed into reality. Every pixel
+                        and function crafted with purpose and a clear user goal in mind.
+                    </p>
+                    <div class="project-card__tags">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>API</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-card__header">
+                        <span class="project-card__folder" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28">
+                                <path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/>
+                            </svg>
+                        </span>
+                        <div class="project-card__links">
+                            <a href="https://github.com/Todska" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-card__title">Project Gamma</h3>
+                    <p class="project-card__desc">
+                        A deep dive into the intersection of functionality and elegance.
+                        Built for performance, reliability, and genuine delight.
+                    </p>
+                    <div class="project-card__tags">
+                        <span>Python</span>
+                        <span>Docker</span>
+                        <span>Cloud</span>
+                    </div>
+                </article>
+            </div>
+            <div class="projects__more reveal">
+                <a href="https://github.com/Todska" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+                    See More on GitHub
+                    <svg viewBox="0 0 16 16" fill="currentColor" width="14" height="14" style="margin-left:4px"><path d="M3.75 2h3.5a.75.75 0 010 1.5h-3.5a.25.25 0 00-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 00.25-.25v-3.5a.75.75 0 011.5 0v3.5A1.75 1.75 0 0112.25 14h-8.5A1.75 1.75 0 012 12.25v-8.5C2 2.784 2.784 2 3.75 2zm6.854-1h4.146a.25.25 0 01.25.25v4.146a.25.25 0 01-.427.177L13.03 4.03 9.28 7.78a.75.75 0 01-1.06-1.06l3.75-3.75-1.543-1.543A.25.25 0 0110.604 1z"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--alt" id="contact">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__tag">04 / Contact</span>
+                <h2 class="section__title">Let's Talk</h2>
+            </div>
+            <div class="contact__content reveal">
+                <p class="contact__text">
+                    Have a project in mind, a question, or just want to say hi?
+                    My inbox is always open.
+                </p>
+                <a href="mailto:hello@atlija.dev" class="btn btn--primary btn--large">Say Hello</a>
+                <div class="contact__links">
+                    <a href="https://github.com/Todska" target="_blank" rel="noopener noreferrer" class="contact__link">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed &amp; Built by <span class="accent">Atlija</span></p>
+            <p class="footer__sub">atlija.github.io</p>
+        </div>
     </footer>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
